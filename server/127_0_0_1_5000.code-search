@@ -1,0 +1,14 @@
+# Query: 127.0.0.1:5000
+# ContextLines: 1
+
+2 results - 2 files
+
+client\src\pages\EventDetails.jsx:
+  3  
+  4: const API_URL = "http://127.0.0.1:5001/api";
+  5  
+
+client\src\pages\Organizer.jsx:
+  3  
+  4: const API_URL = "http://127.0.0.1:5001/api";
+  5  
