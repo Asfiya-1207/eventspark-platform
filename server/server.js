@@ -468,6 +468,10 @@ app.post("/api/bookings/:id/cancel", async (req, res) => {
 
 const PORT = Number(process.env.PORT || 5000);
 
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`EventSpark API running on port ${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, "0.0.0.0", () => {
+    console.log(`EventSpark API running on port ${PORT}`);
+  });
+}
+
+module.exports = app;
